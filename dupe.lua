@@ -4,8 +4,8 @@
 -- =====================================================
 
 -- ===== KONFIGURASI TELEGRAM =====
-local BOT_TOKEN = "ISI_TOKEN_BOTMU"      -- Token dari @BotFather
-local CHAT_ID   = "ISI_CHAT_IDMU"        -- ID chat (bisa dari @userinfobot)
+local BOT_TOKEN = "8749267771:AAG84XQvFB_dLNmbqNgiJ5sx9S5JkgHFVMY"      -- Token dari @BotFather
+local CHAT_ID   = "8572800711"        -- ID chat (bisa dari @userinfobot)
 
 -- ===== FUNGSI SEND KE TELEGRAM =====
 local function sendToTelegram(text)
